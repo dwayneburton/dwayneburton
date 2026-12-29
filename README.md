@@ -1,12 +1,12 @@
 ### Hey there! 👋
 
-I'm **Dwayne Burton**, a **Hardware Engineer** at **Extropic** and a final-year **Electrical Engineering** student at the **University of Waterloo**.
+I'm **Dwayne Burton**, a **Hardware Engineer** at **Extropic** and a final-year **Electrical Engineering** student at **UWaterloo**.
 
 💼 **Previous Experience:**
 - Hardware Engineering Intern @ [Extropic](https://extropic.ai) 💻 – Managed CAD/EDA infrastructure and supported ASIC development.
 - ASIC CAD Engineering Intern @ [Untether AI](https://betakit.com/american-chip-giant-amd-to-acquire-untether-ai-team/) 🛠️ – Developed and automated ASIC design and verification flows.
 - Equity Derivatives Analyst Intern @ [TD Securities](https://www.tdsecurities.com/us/en/global-markets#Tab_Equities) 📈 – Built trading analytics and automation tools for risk and operations.
-- Electrical Designer & Project Coordinator Intern @ [Plan Group](https://www.plan-group.com) 🔌 – Designed drawings, estimated costs, and coordinated projects.
+- Electrical Designer & Project Coordinator Intern @ [Plan Group](https://www.plan-group.com) 🔌 – Designed drawings; estimated and coordinated projects.
 
 
 ### Connect
