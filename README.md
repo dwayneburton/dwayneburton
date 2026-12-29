@@ -13,7 +13,7 @@ I'm **Dwayne Burton**, a **Hardware Engineer** at **Extropic** and a final-year 
 <p>
 <br>
 <a target="_blank" href="https://www.linkedin.com/in/dwayneburton/"><img src="https://img.shields.io/badge/-LinkedIn-0E76A8?style=for-the-badge"></img></a>
-<a target="_blank" href="mailto:dwayne.burton@uwaterloo.ca"><img src="https://img.shields.io/badge/-Email-EAAB00?style=for-the-badge"></img></a>
+<a target="_blank" href="mailto:dwayne.burton17@gmail.com"><img src="https://img.shields.io/badge/-Email-EAAB00?style=for-the-badge"></img></a>
 <br>
 </p>
 <hr>
